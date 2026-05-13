@@ -2,6 +2,8 @@
 
 A simple interactive Python script that processes multiple test cases to determine a mathematical result based on input pairs $(x, n)$.
 
+> 🎬 **Quick Start:** You can check the `demo/` folder directly to watch a video demonstration of the project's runtime effects without running the code.
+
 ## How to Run Your Code for A and B 
 
 ### Prerequisites
