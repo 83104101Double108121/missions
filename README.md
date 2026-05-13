@@ -2,7 +2,7 @@
 
 A simple interactive Python script that processes multiple test cases to determine a mathematical result based on input pairs $(x, n)$.
 
-## How to Run Your Code
+## How to Run Your Code for A and B 
 
 ### Prerequisites
 Make sure you have [Python 3.x](https://python.org) installed on your system. You can check your version by running:

@@ -35,6 +35,43 @@ frontend/
 - Node.js >= 20.20.2
 - npm >= 10.8.2
 
+### Install Node.js with NVM (Recommended)
+
+**What is NVM?**
+NVM (Node Version Manager) allows you to install and manage multiple Node.js versions easily.
+
+**Install NVM:**
+```bash
+# macOS/Linux
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+
+# Windows
+# Download and install from: https://github.com/coreybutler/nvm-windows/releases
+
+# After installation, restart your terminal
+```
+
+**Install Node.js with NVM:**
+```bash
+# Install Node.js 20 (LTS)
+nvm install 20
+
+# Use Node.js 20
+nvm use 20
+
+# Set Node.js 20 as default
+nvm alias default 20
+
+# Verify installation
+node --version  # Should show v20.x.x
+npm --version   # Should show 10.x.x
+```
+
+**Alternative: Direct Installation**
+If you prefer not to use NVM, you can download Node.js directly from:
+- Official website: https://nodejs.org
+- Download Node.js 20.x LTS version
+
 ## Installation
 
 1. **Install dependencies**:

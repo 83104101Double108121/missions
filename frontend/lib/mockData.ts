@@ -30,6 +30,7 @@ export const mockProduct: Product = {
 
 // Mock API: Get product details
 export async function fetchProductDetails(productId: string): Promise<Product> {
+  await new Promise((resolve) => setTimeout(resolve, 1500));
   // Simulate random API error (10% chance)
   if (Math.random() < 0.1) {
     throw new Error("Failed to fetch product details. Please try again.");
